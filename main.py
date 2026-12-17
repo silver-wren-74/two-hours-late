@@ -5,9 +5,11 @@ import os
 # second actor (the alarm itself emails the boss -- social consequence),
 # twist ending is an action (arriving with donuts, asking her to act
 # surprised), not a static apology. 23 words, under the 25-word cap.
+# Finisher revision: closed up the em dash so the word count reads
+# unambiguously as 23 and the text is 2 bytes smaller (tie-break).
 LINE = (
     "Ms. Hart, my alarm snoozed itself 11 times, then emailed you "
-    "'working from home' \u2014 I'm in the lift with donuts, please act surprised."
+    "'working from home'\u2014I'm in the lift with donuts, please act surprised."
 )
 
 
